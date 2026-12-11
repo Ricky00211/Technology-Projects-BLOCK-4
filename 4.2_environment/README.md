@@ -56,6 +56,7 @@ https://datacenters.microsoft.com/sustainability/efficiency/
 ### 3.1 What’s public (policies, metrics)
 
 OpenAI has reported on the energy and carbon footprint of ChatGPT, providing estimates of electricity, water, and emissions associated with individual AI queries. The company has acknowledged the limitations of its study, which only represents a quarter of its inference capacity and is a snapshot from a single month. OpenAI aims to address the environmental costs of AI as its services become increasingly popular, with a focus on transparency and informed decision-making.
+
 https://www.earthday.org/the-true-price-of-every-chatgpt-prompt/
 https://windowsreport.com/openai-reveals-how-much-electricity-and-water-chatgpt-uses-per-query/
 <img width="2048" height="1448" alt="image" src="https://github.com/user-attachments/assets/29781e10-dddf-43f1-9828-01112c76cb0c" />
@@ -66,6 +67,7 @@ https://windowsreport.com/openai-reveals-how-much-electricity-and-water-chatgpt-
 ### 3.2 Operational realities & carbon‑aware opportunities (≈1 paragraph)
 Time-Shifting Non-Urgent Batch Work: Schedule non-urgent workloads to run during off-peak hours when energy costs are lower.
 Region Choice for Background Analytics: Optimize workloads by choosing regions with sustainable energy sources, such as those near renewable energy projects. Demand-Shaping During Dirty Hours: Adjust the timing of workloads to align with energy availability, minimizing peak energy consumption. 
+
 https://docs.cloud.google.com/architecture/framework/sustainability/ai-ml-energy-efficiency
 https://grokipedia.com/page/Environmental_impact_of_video_streaming_and_AI
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/b0c082f0-05c9-4bea-acbe-b52336fd3b42" />
@@ -74,8 +76,8 @@ https://grokipedia.com/page/Environmental_impact_of_video_streaming_and_AI
 
 ### 3.3 Water awareness (3–5 sentences)
 
--OpenAI has divided water use into direct or indirect water usage. Indirect water consumption is defined as water used by power plants to produce electricity, and direct water consumption is defined as water used for cooling at data centres.
-The average direct water consumption is 0.97 millilitres, but this is only the median for the data. At the US data centre sites, the median indirect water use is 0.91 millilitres per request, while the average is 11 millilitres per request.
+-OpenAI has divided water use into direct or indirect water usage. Indirect water consumption is defined as water used by power plants to produce electricity, and direct water consumption is defined as water used for cooling at data centres.The average direct water consumption is 0.97 millilitres, but this is only the median for the data. At the US data centre sites, the median indirect water use is 0.91 millilitres per request, while the average is 11 millilitres per request.
+
 https://www.livemint.com/ai/how-much-power-does-chatgpt-consume-per-prompt-openai-reveals-electricity-and-water-usage-11796900748726.html
 
 <img width="1456" height="1019" alt="image" src="https://github.com/user-attachments/assets/6277928a-b491-494a-84a0-d24403251868" />
