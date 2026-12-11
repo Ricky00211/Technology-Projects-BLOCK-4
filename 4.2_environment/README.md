@@ -83,29 +83,37 @@ https://www.livemint.com/ai/how-much-power-does-chatgpt-consume-per-prompt-opena
 ---
 
 ## 4) Two concrete recommendations (≈150–200 words total)
-- **For the operator**: *Write 2–4 sentences. Make it specific, feasible this year (e.g., expand region‑level LB transparency; heat‑reuse; publish WUE and peak‑day capacity; carbon‑aware job slots).*  
-- **For the platform**: *Write 2–4 sentences. Example themes: default carbon‑aware scheduling for non‑urgent tasks; nudge background jobs to low‑carbon regions; lightweight formats/bitrates at no QoE loss; publish more granular impact data.*
 
----
 
-## References (numbered list with links)
-*List every source you cited, as a numbered list. Use direct links to official reports or reputable analyses. Example:*  
-1. *Organisation/Report title (Year).* [Link](https://example.org)  
-2. *Provider tool or dashboard doc.* [Link](https://example.org)
+• For the operator (Microsoft Azure): 
 
-> **Tips**: Prefer recent operator/platform sustainability reports; electricity‑sector analyses (e.g., IEA/EIA); major cloud carbon‑tool docs (AWS CCFT / Google Carbon Footprint / Azure Carbon Optimisation). Match each number to an inline citation in the text like this: `[1]`.
+Build upon the metro-level disclosures in the 2026 Environmental Sustainability Report by exposing real-time, region-level location-based (LB) carbon intensity and Water Usage Effectiveness (WUE) metrics directly within the Azure Carbon Optimization API [1, 3]. Currently. 
 
----
+Offering hourly marginal grid signals and explicit "carbon-aware compute slots" will enable high-density AI tenants to shift non-urgent workloads away from fossil-heavy peak grid windows and water-stressed regions this year.
 
-## Optional appendix (delete if unused)
-- **Figure A1**: *Intensity vs time for two regions with your recommended window highlighted.*
-- **Data extraction notes**: *Where you pulled numbers from (page/table), any assumptions.*
-- **Glossary (one‑liners)**: *LB, MB, WUE, Scope 1/2/3.*
+• LB (Location-Based): Grid emissions accounting based on average regional power grid emission factors rather than contractual clean energy purchases.
 
----
+• MB (Market-Based): Emissions accounting that reflects specific electricity contracts, Power Purchase Agreements (PPAs), and Renewable Energy Certificates (RECs) [2, 5].
 
-### Formatting hints (delete after drafting)
-- Use short paragraphs, bullets, and tables sparingly for clarity.
-- Keep units consistent (e.g., gCO₂/kWh; kgCO₂). If you compute anything, show the formula.
-- Prefer **location‑based** data for comparisons across regions/times; mention MB only to explain the accounting difference.
-- Avoid vague claims (e.g., “green”, “sustainable”) unless backed by a specific metric and citation.
+• WUE (Water Usage Effectiveness): A sustainability metric measuring a data center's annual site water usage (in liters) divided by its IT equipment energy consumption (in kWh).(https://www.microsoft.com/en-us/corporate-responsibility/topics/sustainability/report/?googsrc=ai-uk
+![Transforming datacenter water efficiency](https://www.microsoft.com/en-us/microsoft-cloud/blog/wp-content/uploads/2024/07/Screenshot-2024-07-24-090549.png)
+
+• For the platform (OpenAI / ChatGPT): 
+
+Implement default carbon- and water-aware workload routing for asynchronous and heavy agentic tasks (such as deep research or long-horizon Codex jobs), which consume nearly ten times more electricity than median text queries [6, 7]. 
+
+OpenAI should dynamically shift these delay-tolerant jobs to cloud regions utilizing closed-loop cooling and low-carbon grids during off-peak hours .
+
+(LB) emissions data alongside Water Usage Effectiveness (WUE) to give customers the exact metrics needed to route workloads toward cleaner, less water-stressed grids.
+
+Second, introduce discounted "carbon-aware" compute tiers that automatically shift flexible batch jobs and model training to low-carbon windows on the local grid. 
+
+ https://sustainableaigroup.com/openai-dec2026
+
+• Carbon-Aware Scheduling: Shift non-urgent workloads—such as model training, fine-tuning, and batch API jobs—to times and data center regions with high renewable energy availability.
+
+• Lightweight Model Routing: Automatically direct routine queries to smaller, distilled models and offer optional "eco-mode" toggles for concise outputs without sacrificing response quality.
+
+• Granular Impact Reporting: Publish transparent, query-level energy and water consumption metrics to foster accountability and help users make sustainable choices.
+![Carbon aware computing for datacenters](https://luiscruz.github.io/green-ai/img/radovanovi-carbon.svg)
+
