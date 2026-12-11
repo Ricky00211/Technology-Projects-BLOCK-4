@@ -54,7 +54,6 @@ https://grokipedia.com/page/Environmental_impact_of_video_streaming_and_AI
 
 
 ### 3.3 Water awareness (3–5 sentences)
-*If the platform operates first‑party data centres (or relies heavily on hyperscalers in water‑stressed regions), note potential WUE/peak‑day implications. If no data is available, state that and explain what should be reported.*
 
 -OpenAI has divided water use into direct or indirect water usage. Indirect water consumption is defined as water used by power plants to produce electricity, and direct water consumption is defined as water used for cooling at data centres.
 The average direct water consumption is 0.97 millilitres, but this is only the median for the data. At the US data centre sites, the median indirect water use is 0.91 millilitres per request, while the average is 11 millilitres per request.
